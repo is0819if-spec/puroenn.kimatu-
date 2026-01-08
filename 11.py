@@ -1,0 +1,3 @@
+numbers = [5,4,3,2,1]
+for i in range(len(numbers)):
+    print(numbers[i])
